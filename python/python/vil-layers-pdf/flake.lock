@@ -1,0 +1,27 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797649122,
+        "narHash": "sha256-fl6oOUFQS0/ocMa05u3sD/2fpn20wewFPH9iVO10ZRc=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "765fb69ffe90f43cb8b808b31b800cbe8649e762",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
