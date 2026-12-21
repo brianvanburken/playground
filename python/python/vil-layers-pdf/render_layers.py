@@ -4,7 +4,7 @@ import sys
 from html import escape
 
 LAYER_COUNT = 3
-LAYER_TITLES = ["Layer 0  Base", "Layer 1  Numbers / Nav / Mouse  (hold ` )", "Layer 2  F-keys / Symbols  (hold Bksp)"]
+LAYER_TITLES = ["Layer 0  Base", "Layer 1  Numbers / Symbols  (hold ' )", "Layer 2  F-keys / Media / Arrows  (hold Tab)"]
 
 PAGE_WIDTH_MM = 210
 PAGE_HEIGHT_MM = 297
